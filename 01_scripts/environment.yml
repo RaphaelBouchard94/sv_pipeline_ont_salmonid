@@ -1,0 +1,18 @@
+name: salmonid_sv
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.12
+  - ncbi-datasets-cli
+  - unzip
+  - samtools=1.21
+  - bcftools=1.21
+  - htslib=1.21
+  - chopper
+  - meryl
+  - winnowmap
+  - sniffles=2.8.1
+  - mummer4
+  - syri
+  - plotsr
+  - minimap2
+  - bedtools
