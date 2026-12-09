@@ -14,7 +14,7 @@ first (`rainbow` or `WCT`).
 ## Install
 
 ```bash
-conda env create -f 01_scripts/environment.yml
+conda env create -f environment.yml
 conda activate salmonid_sv
 ```
 
