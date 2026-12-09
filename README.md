@@ -1,5 +1,12 @@
 # Structural variants in salmonids: ONT pipeline
 
+This pipeline processes ONT reads and outputs stuctural variants for salmonids.
+It takes as an input either an unaligned dorado BAM or a FASTQ. It then aligns
+the reads with Winnowmap (map-ont). Finally, it uses Sniffles2 to call SVs.
+
+The scripts starting with 10 are for specific comparison of SV across salmonids
+species. They are still in development.
+
 Every script is run from the top folder. It reads from one numbered folder, writes to the
 next, and logs to `00_archive/`. Scripts used for several references take the reference name
 first (`rainbow` or `WCT`). 
