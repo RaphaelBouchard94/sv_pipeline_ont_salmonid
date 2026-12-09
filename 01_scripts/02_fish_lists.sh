@@ -1,6 +1,5 @@
 #!/bin/bash
 # 02_fish_lists.sh
-# Plan C: lists the fish to align to each reference.
 # In : 02_raw_data/fish_table.tsv (fish, group, clade), 02_raw_data/references.tsv
 # Out: 02_raw_data/samples_REF.txt, 02_raw_data/groups_REF.tsv for each reference
 # Usage: bash 01_scripts/02_fish_lists.sh

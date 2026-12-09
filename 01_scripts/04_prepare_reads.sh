@@ -1,13 +1,12 @@
 #!/bin/bash
 # 04_prepare_reads.sh
 # Converts each fish's reads to FASTQ, keeps reads >= 1 kb and >= Q10, keeps the methylation tags.
-# Runs once per fish, whatever the reference.
 # In : 02_raw_data/FISH.bam (unaligned, from dorado) or 02_raw_data/FISH.fastq.gz
 # Out: 04_reads/FISH.fastq.gz
 # Usage: bash 01_scripts/04_prepare_reads.sh [FISH]   (no FISH: every fish in 02_raw_data/fish_table.tsv)
 
 MIN_LENGTH=1000
-MIN_QUALITY=10     # 7 for R9.4.1 reads
+MIN_QUALITY=10     
 THREADS=8
 
 set -euo pipefail
