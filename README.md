@@ -38,7 +38,7 @@ salmonid_sv_pipeline/
   10_interspecific/  rainbow/  WCT/   (each with assembly/ from 10a)
 ```
 
-| Reference | Accession | Fish (plan C) | 10a compares with |
+| Reference | Accession | Fish used for analysis | 10a compares with |
 |---|---|---|---|
 | rainbow | GCF_057628025.1 | all fish | WCT |
 | WCT | GCF_045791955.1 | all WCT, 10 rainbow, 10 Athabasca, 10 bull trout | rainbow |
